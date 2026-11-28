@@ -1,0 +1,200 @@
+{
+  "game.player.hurt": {
+    "category": "player",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 0.97,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1.03,
+        "weight": 1
+      }
+    ]
+  },
+  "game.player.die": {
+    "category": "player",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "steve_hurt/death1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/death2",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/death3",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      }
+    ]
+  },
+  "entity.player.hurt": {
+    "category": "player",
+    "replace": true,
+    "subtitle": "subtitles.entity.player.hurt",
+    "sounds": [
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 0.97,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1.03,
+        "weight": 1
+      }
+    ]
+  },
+  "entity.player.death": {
+    "category": "player",
+    "replace": true,
+    "subtitle": "subtitles.entity.player.death",
+    "sounds": [
+      {
+        "name": "steve_hurt/death1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/death2",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/death3",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      }
+    ]
+  },
+  "entity.player.hurt_drown": {
+    "category": "player",
+    "replace": true,
+    "subtitle": "subtitles.entity.player.hurt_drown",
+    "sounds": [
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 0.97,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1.03,
+        "weight": 1
+      }
+    ]
+  },
+  "entity.player.hurt_on_fire": {
+    "category": "player",
+    "replace": true,
+    "subtitle": "subtitles.entity.player.hurt_on_fire",
+    "sounds": [
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 0.97,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1.03,
+        "weight": 1
+      }
+    ]
+  },
+  "entity.player.hurt_sweet_berry_bush": {
+    "category": "player",
+    "replace": true,
+    "subtitle": "subtitles.entity.player.hurt",
+    "sounds": [
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 0.97,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1.03,
+        "weight": 1
+      }
+    ]
+  },
+  "entity.player.hurt_freeze": {
+    "category": "player",
+    "replace": true,
+    "subtitle": "subtitles.entity.player.freeze_hurt",
+    "sounds": [
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 0.97,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1,
+        "weight": 1
+      },
+      {
+        "name": "steve_hurt/hurt1",
+        "volume": 1,
+        "pitch": 1.03,
+        "weight": 1
+      }
+    ]
+  }
+}
