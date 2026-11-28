@@ -43,15 +43,16 @@
 
 | Minecraft Java | 状态 |
 | --- | --- |
-| 1.7.10 – 1.8.9 | 支持，完全匹配 |
-| 1.9 – 1.20.1 | 支持；首次启用可能提示“旧版本资源包”，确认即可 |
+| 1.7.10 – 1.8.9 | 支持；通常直接加载 |
+| 1.9 – 1.19.4 | 支持；首次启用可能提示“较新版本资源包”，确认即可 |
+| 1.20 – 1.20.1 | 支持，格式 15 完全匹配 |
 | 1.20.2 – 1.21.8 | 支持，无提示 |
 | 1.21.9 – 1.21.11 | 支持，无提示 |
 | 26.1 – 26.3 | 支持，无提示 |
 | 26.4 快照 | 格式范围已覆盖，以实际快照为准 |
 
-> **1.9 – 1.20.1 的提示不是功能不兼容。**  
-> 这些客户端只认识单个 pack_format，不认识 supported_formats。本包把 pack_format 设为 1 以保证 1.7.10 可用，所以它们会把包标成“旧版本”；在资源包界面确认启用后一切正常。1.20.2+ 与 1.21.9+ 使用新的格式字段，不会提示。
+> **1.9 – 1.19.4 的提示不是功能不兼容。**<br>
+> 这些客户端只认识单个 pack_format。为了同时满足 1.21.9+ / 26.3 的硬性要求（多版本包的 pack_format 不能低于 15），本包使用 pack_format 15；1.9 – 1.19.4 会把它标成“较新版本”。确认启用后一切正常。1.7.10 / 1.8.9 通常直接加载；1.20 – 1.20.1 正好是 15；1.20.2+ 与 1.21.9+ 使用新的格式字段，不会提示。
 
 ## 安装
 
@@ -102,7 +103,7 @@ A universal Minecraft Java resource pack that replaces **player** hurt sounds wi
 - One zip, no mods.
 - Only player events are overridden; other mobs keep their vanilla hurt sounds.
 - Covers normal hurt, drowning, fire, freezing, sweet berry bush, and death.
-- On 1.9 – 1.20.1 the pack list may show a harmless “made for an older version” notice. Confirm and enable; it works. 1.20.2+ and 1.21.9+ show no notice.
+- On 1.9 – 1.19.4 the pack list may show a harmless “made for a newer version” notice. Confirm and enable; it works. 1.7.10/1.8.9 usually load directly; 1.20–1.20.1 match 15 exactly; 1.20.2+ and 1.21.9+ show no notice.
 - Fall damage sounds are intentionally left vanilla.
 
 Audio previews are the players above. The full source, build script, and version matrix are on GitHub.

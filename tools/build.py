@@ -2,9 +2,11 @@
 """Validate and package Steve Hurt Sound Rework.
 
 The pack is intentionally a single universal archive:
-  * pack_format 1 keeps 1.7.10-1.8.9 happy.
-  * supported_formats 1..999 covers 1.20.2-1.21.8.
-  * min_format/max_format 1..999 covers 1.21.9+ (including 26.x).
+  * pack_format 15 is the legacy marker. 1.7.10/1.8.9 do not check it;
+  * 1.9-1.19.4 may show a one-time "newer pack" notice; 1.20-1.20.1 match it exactly.
+  * supported_formats 15..999 covers 1.20.2-1.21.8.
+  * min_format/max_format 15..999 covers 1.21.9+ (including 26.x).
+  * 1.21.9+/26.x reject a multi-version pack whose pack_format is below 15.
 Old versions that do not understand the newer fields simply ignore them.
 
 Usage:
@@ -89,12 +91,12 @@ def validate() -> dict:
     pack = meta.get("pack")
     if not isinstance(pack, dict):
         fail("pack.mcmeta must contain a pack object")
-    if pack.get("pack_format") != 1:
-        fail("pack.pack_format must be 1 for 1.7.10-1.8.9")
-    if pack.get("supported_formats") != [1, 999]:
-        fail("pack.supported_formats must be [1, 999]")
-    if pack.get("min_format") != 1 or pack.get("max_format") != 999:
-        fail("pack.min_format/max_format must be 1/999 for 1.21.9+")
+    if pack.get("pack_format") != 15:
+        fail("pack.pack_format must be 15: 1.21.9+ rejects multi-version packs below 15")
+    if pack.get("supported_formats") != [15, 999]:
+        fail("pack.supported_formats must be [15, 999]")
+    if pack.get("min_format") != 15 or pack.get("max_format") != 999:
+        fail("pack.min_format/max_format must be 15/999 for 1.21.9+")
     description = pack.get("description")
     if not isinstance(description, str) or not description.strip():
         fail("pack.description must be a non-empty string")

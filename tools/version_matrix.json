@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "pack_format": 1,
+  "pack_format": 15,
   "supported_formats": [
-    1,
+    15,
     999
   ],
   "ranges": [

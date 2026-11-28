@@ -22,11 +22,12 @@
 - Player hurt sounds are now overridden through <code>sounds.json</code> instead of replacing <code>damage/hit*.ogg</code>.
 - Duplicated hurt files consolidated into one <code>hurt1.ogg</code> with subtle pitch variation.
 - <code>death3.ogg</code> is now a -6% pitch variant of <code>death2.ogg</code>; the original two files were byte-identical.
-- <code>pack.mcmeta</code> now carries both the legacy <code>pack_format</code> and the modern <code>supported_formats</code> / <code>min_format</code> / <code>max_format</code> fields.
+- <code>pack.mcmeta</code> now carries both the legacy <code>pack_format</code> and the modern <code>supported_formats</code> / <code>min_format</code> / <code>max_format</code> fields: <code>pack_format 15</code>, <code>supported_formats [15, 999]</code>, <code>min_format/max_format 15/999</code>. 1.21.9+/26.3 rejects multi-version packs with <code>pack_format</code> below 15; 1.7.10/1.8.9 ignore the field; 1.9–1.19.4 may show a one-time newer-version confirmation.
 
 ### Fixed
 
-- Minecraft 1.16.5+ rejecting the pack because <code>pack_format</code> was 75 while newer format fields were not understood.
+- Minecraft 1.16.5+ rejecting the pack because <code>pack_format</code> was 75 while newer format fields were not understood. The pack now loads on 1.9–1.19.4 (one-time newer-version confirmation) and on 1.20.2+/1.21.9+/26.3 without a notice.
+- 1.21.9+/26.3 rejecting a multi-version <code>pack.mcmeta</code> whose <code>pack_format</code> was below 15; the metadata now uses 15 and matching ranges.
 - All mobs (not just the player) losing their vanilla hurt sounds when <code>damage/hit*.ogg</code> was replaced.
 - Unused and duplicate audio files bloating the archive.
 

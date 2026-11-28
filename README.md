@@ -43,8 +43,8 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
 
 | Minecraft Java | 资源包格式 | 说明 |
 | --- | ---: | --- |
-| 1.7.10 – 1.8.9 | 1 | 完全匹配，无提示 |
-| 1.9 – 1.10.2 | 2 | 可能显示一次“旧版本资源包”提示，确认后正常加载 |
+| 1.7.10 – 1.8.9 | 1 | 可直接加载；若出现提示，确认即可 |
+| 1.9 – 1.10.2 | 2 | 可能提示“较新版本资源包”，确认后加载 |
 | 1.11 – 1.12.2 | 3 | 同上；1.12+ 开始有溺水/着火独立事件 |
 | 1.13 – 1.14.4 | 4 | 同上；1.14+ 开始有甜浆果事件 |
 | 1.15 – 1.16.1 | 5 | 同上 |
@@ -54,7 +54,7 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
 | 1.19 – 1.19.2 | 9 | 同上 |
 | 1.19.3 | 12 | 同上 |
 | 1.19.4 | 13 | 同上 |
-| 1.20 – 1.20.1 | 15 | 同上 |
+| 1.20 – 1.20.1 | 15 | 格式 15 完全匹配，无提示 |
 | 1.20.2 | 18 | 使用 <code>supported_formats</code>，无提示 |
 | 1.20.3 – 1.20.4 | 22 | 无提示 |
 | 1.20.5 – 1.20.6 | 32 | 无提示 |
@@ -71,8 +71,8 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
 | 26.3 | 97 | 无提示 |
 | 26.4 快照 | 98 – 104 | 格式范围覆盖；以实际快照为准 |
 
-> **关于 1.9 – 1.20.1 的提示**<br>
-> 这些版本只认识单个 <code>pack_format</code>，无法理解 <code>supported_formats</code>。本包把 <code>pack_format</code> 设为 1 以保证 1.7.10 可用，因此 1.9 – 1.20.1 会把它标成“旧版本”。这只是版本标签提示，不是功能不兼容；在资源包界面确认启用即可。1.20.2+ 和 1.21.9+ 不会再提示。
+> **关于 1.9 – 1.19.4 的提示**<br>
+> 这些版本只认识单个 <code>pack_format</code>。为了同时满足 1.21.9+ / 26.3 的硬性要求（多版本包的 <code>pack_format</code> 不能低于 15），本包使用 <code>pack_format: 15</code>；1.9 – 1.19.4 会把它标成“较新版本”。这只是版本标签提示，不是功能不兼容；确认启用即可。1.7.10 / 1.8.9 通常直接加载；1.20 – 1.20.1 正好是 15；1.20.2+ 与 1.21.9+ 使用新字段，均不会提示。
 
 > **未替换摔落伤害**：<code>entity.player.big_fall</code> / <code>small_fall</code> 仍使用原版落地声，以保留“摔到地上”的物理感。本包替换的是玩家受伤时的人声与死亡声。如果你希望摔落也播“oof”，可以在 <code>sounds.json</code> 里加这两个事件。
 
@@ -101,14 +101,16 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
 
     {
       "pack": {
-        "pack_format": 1,
-        "supported_formats": [1, 999],
-        "min_format": 1,
+        "pack_format": 15,
+        "supported_formats": [15, 999],
+        "min_format": 15,
         "max_format": 999
       }
     }
 
-- 1.7.10 – 1.20.1：读取 <code>pack_format</code>。
+- 1.7.10 – 1.8.9：不校验或只做提示，可直接加载。
+- 1.9 – 1.19.4：读取 <code>pack_format</code>，会提示“较新版本”（因为值是 15）。
+- 1.20 – 1.20.1：<code>pack_format</code> 正好是 15，无提示。
 - 1.20.2 – 1.21.8：读取 <code>supported_formats</code>。
 - 1.21.9+：读取 <code>min_format</code> / <code>max_format</code>。
 
@@ -190,7 +192,7 @@ A universal Minecraft Java resource pack that replaces **player** hurt sounds wi
 - One zip, no mods, works on vanilla clients.
 - Only player events are overridden; other mobs keep their vanilla hurt sounds.
 - Covers normal hurt, drowning, fire, freezing, sweet berry bush, and death.
-- On 1.9 – 1.20.1 the pack list may show a harmless “made for an older version” notice because those clients only understand <code>pack_format</code>. Confirm and enable; it works. 1.20.2+ and 1.21.9+ use the newer format fields and show no notice.
+- On 1.9 – 1.19.4 the pack list may show a harmless “made for a newer version” notice because those clients only understand <code>pack_format</code> and the pack uses 15. Confirm and enable; it works. 1.7.10/1.8.9 usually load directly; 1.20–1.20.1 match 15 exactly; 1.20.2+ and 1.21.9+ use the newer format fields and show no notice.
 - Fall damage sounds are intentionally left vanilla.
 
 Build with <code>python tools/build.py</code>; the output is <code>dist/SteveHurtSoundRework-v1.0.0.zip</code>.
