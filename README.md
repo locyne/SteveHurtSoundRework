@@ -17,7 +17,7 @@
 
 ## 试听 / Preview
 
-> GitHub 的 README 不能内嵌音频，下面用原始文件链接。  
+> GitHub 的 README 不能内嵌音频，下面用原始文件链接。<br>
 > **Modrinth 项目描述页使用同样的文件，但会直接显示播放器，无需下载。**
 
 | 音效 | 试听 |
@@ -71,7 +71,7 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
 | 26.3 | 97 | 无提示 |
 | 26.4 快照 | 98 – 104 | 格式范围覆盖；以实际快照为准 |
 
-> **关于 1.9 – 1.20.1 的提示**  
+> **关于 1.9 – 1.20.1 的提示**<br>
 > 这些版本只认识单个 <code>pack_format</code>，无法理解 <code>supported_formats</code>。本包把 <code>pack_format</code> 设为 1 以保证 1.7.10 可用，因此 1.9 – 1.20.1 会把它标成“旧版本”。这只是版本标签提示，不是功能不兼容；在资源包界面确认启用即可。1.20.2+ 和 1.21.9+ 不会再提示。
 
 > **未替换摔落伤害**：<code>entity.player.big_fall</code> / <code>small_fall</code> 仍使用原版落地声，以保留“摔到地上”的物理感。本包替换的是玩家受伤时的人声与死亡声。如果你希望摔落也播“oof”，可以在 <code>sounds.json</code> 里加这两个事件。
