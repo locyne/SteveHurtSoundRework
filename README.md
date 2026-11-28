@@ -78,7 +78,7 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
 
 ## 安装 / Install
 
-1. 下载 <code>dist/SteveHurtSoundRework-v1.0.0.zip</code>（或从 Releases 下载）。
+1. 下载仓库里的 <code>dist/SteveHurtSoundRework-v1.0.0.zip</code>。
 2. 放进 <code>.minecraft/resourcepacks/</code>。
 3. 游戏内 **选项 → 资源包**，把包移到右侧启用。
 4. 不需要 Fabric / Forge / NeoForge / Quilt。
@@ -156,7 +156,7 @@ Modrinth 描述页的播放器代码见 [docs/modrinth-description.md](docs/modr
     docs/modrinth-description.md  # 可直接粘贴到 Modrinth 的描述
     docs/modrinth-upload.md       # 上传步骤与检查清单
     docs/pack-icon-prompt.md      # 让 ChatGPT 生成 pack.png 的提示词指南
-    dist/                         # 构建产物（git 忽略）
+    dist/                         # 构建产物：v1.0.0 zip + SHA256SUMS.txt 已提交
 
 
 ## 图标 / Icon

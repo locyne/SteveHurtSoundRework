@@ -1,6 +1,4 @@
-# Build output
-dist/
-
+# Build output: the release zip and checksum are committed on purpose.
 # Python
 __pycache__/
 *.py[cod]

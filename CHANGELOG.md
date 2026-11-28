@@ -22,7 +22,7 @@
 - Player hurt sounds are now overridden through <code>sounds.json</code> instead of replacing <code>damage/hit*.ogg</code>.
 - Duplicated hurt files consolidated into one <code>hurt1.ogg</code> with subtle pitch variation.
 - <code>death3.ogg</code> is now a -6% pitch variant of <code>death2.ogg</code>; the original two files were byte-identical.
-- <code>pack.mcmeta</code> now carries both the legacy <code>pack_format</code> and the modern <code>supported_formats</code> / <code>min_format</code> / <code>max_format</code> fields: <code>pack_format 15</code>, <code>supported_formats [15, 999]</code>, <code>min_format/max_format 15/999</code>. 1.21.9+/26.3 rejects multi-version packs with <code>pack_format</code> below 15; 1.7.10/1.8.9 ignore the field; 1.9–1.19.4 may show a one-time newer-version confirmation.
+- <code>pack.mcmeta</code> now carries both the legacy <code>pack_format</code> and the modern <code>supported_formats</code> / <code>min_format</code> / <code>max_format</code> fields: <code>pack_format 15</code>, <code>supported_formats [15, 999]</code>, <code>min_format/max_format 15/999</code>. 1.21.9+/26.3 rejects multi-version packs with <code>pack_format</code> below 15; 1.7.10 ignores the field; 1.8.9–1.19.4 may show a one-time newer-version confirmation.
 
 ### Fixed
 
