@@ -190,7 +190,7 @@ def build(output: Path) -> None:
     print(f"size   {output.stat().st_size:,} bytes")
     print(f"sha256 {digest}")
     (output.parent / "SHA256SUMS.txt").write_text(
-        f"{digest}  {output.name}\n", encoding="utf-8"
+        f"{digest}  {output.name}\n", encoding="utf-8", newline="\n"
     )
 
 
