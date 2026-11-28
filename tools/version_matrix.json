@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "pack_format": 1,
+  "supported_formats": [
+    1,
+    999
+  ],
+  "ranges": [
+    {
+      "label": "1.7.10–1.8.9",
+      "formats": [
+        1
+      ],
+      "events": [
+        "game.player.hurt",
+        "game.player.die"
+      ]
+    },
+    {
+      "label": "1.9–1.10.2",
+      "formats": [
+        2
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death"
+      ]
+    },
+    {
+      "label": "1.11–1.12.2",
+      "formats": [
+        3
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire"
+      ]
+    },
+    {
+      "label": "1.13–1.14.4",
+      "formats": [
+        4
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush"
+      ]
+    },
+    {
+      "label": "1.15–1.16.1",
+      "formats": [
+        5
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush"
+      ]
+    },
+    {
+      "label": "1.16.2–1.16.5",
+      "formats": [
+        6
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush"
+      ]
+    },
+    {
+      "label": "1.17–1.17.1",
+      "formats": [
+        7
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.18–1.18.2",
+      "formats": [
+        8
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.19–1.19.2",
+      "formats": [
+        9
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.19.3",
+      "formats": [
+        12
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.19.4",
+      "formats": [
+        13
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.20–1.20.1",
+      "formats": [
+        15
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.20.2",
+      "formats": [
+        18
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.20.3–1.20.4",
+      "formats": [
+        22
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.20.5–1.20.6",
+      "formats": [
+        32
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21–1.21.1",
+      "formats": [
+        34
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.2–1.21.3",
+      "formats": [
+        42
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.4",
+      "formats": [
+        46
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.5",
+      "formats": [
+        55
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.6",
+      "formats": [
+        63
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.7–1.21.8",
+      "formats": [
+        64
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.9–1.21.10",
+      "formats": [
+        69
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "1.21.11",
+      "formats": [
+        75
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "26.1–26.1.2",
+      "formats": [
+        84
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "26.2",
+      "formats": [
+        88
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "26.3",
+      "formats": [
+        97
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    },
+    {
+      "label": "26.4 snapshots",
+      "formats": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "events": [
+        "entity.player.hurt",
+        "entity.player.death",
+        "entity.player.hurt_drown",
+        "entity.player.hurt_on_fire",
+        "entity.player.hurt_sweet_berry_bush",
+        "entity.player.hurt_freeze"
+      ]
+    }
+  ]
+}
