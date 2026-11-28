@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/locyne/SteveHurtSoundRework/master/pack/pack.png" width="140" alt="Steve Hurt Sound Rework">
+  <img src="https://raw.githubusercontent.com/locyne/SteveHurtSoundRework/master/docs/pack-icon-512.png" width="140" alt="Steve Hurt Sound Rework">
 </p>
 
 # Steve Hurt Sound Rework

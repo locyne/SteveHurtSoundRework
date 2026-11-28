@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pack/pack.png" width="140" alt="Steve Hurt Sound Rework">
+  <img src="docs/pack-icon-512.png" width="140" alt="Steve Hurt Sound Rework">
 </p>
 
 # Steve Hurt Sound Rework
